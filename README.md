@@ -99,7 +99,7 @@ Mohale Serote, Lodewikus, Tshegofatso, Tumisho, Deps
 
 ## Roadmap
 
-Documented in _Deliverable 6: Conclusion and Recommendations_: voice commands, braille display support, a simplified cognitive mode, multi-language support for South Africa's official languages, PWA expansion, and a microservices backend.
+Documented: voice commands, braille display support, a simplified cognitive mode, multi-language support for South Africa's official languages, PWA expansion, and a microservices backend.
 
 ---
 
