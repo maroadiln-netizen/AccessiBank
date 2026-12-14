@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="?android:attr/colorBackground"
+    android:importantForAccessibility="yes"
+    android:fitsSystemWindows="false"
+    android:clipToPadding="false"
+    android:paddingTop="24dp"
+    android:paddingBottom="24dp">
+
+    <!-- Header Bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="?attr/colorHeaderSurface"
+        android:paddingTop="48dp"
+        android:paddingBottom="16dp"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:minHeight="88dp">
+
+        <!-- Back Button -->
+        <ImageView
+            android:id="@+id/ivBack"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@drawable/ic_arrow_back"
+            android:background="?android:attr/selectableItemBackgroundBorderless"
+            app:tint="?attr/headerTitleTextColor"
+            android:padding="8dp"
+            android:contentDescription="Back"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="EAP Limits"
+            android:textColor="?attr/headerTitleTextColor"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:gravity="center" />
+
+        <!-- Empty space for perfect centering -->
+        <View
+            android:layout_width="40dp"
+            android:layout_height="40dp" />
+
+    </LinearLayout>
+
+    <!-- Main Content -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:paddingBottom="32dp">
+
+            <!-- Information Card -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="?android:attr/colorBackground"
+                android:padding="20dp"
+                android:elevation="2dp"
+                android:layout_marginBottom="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Electronic Account Payment (EAP) Limits"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="?android:attr/textColorPrimary"
+                    android:layout_marginBottom="12dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Set monthly limits for electronic payments from your account. This helps protect your account from unauthorized transactions."
+                    android:textSize="14sp"
+                    android:textColor="?android:attr/textColorSecondary"
+                    android:layout_marginBottom="16dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Current Monthly Limit:"
+                    android:textSize="14sp"
+                    android:textColor="?android:attr/textColorSecondary"
+                    android:layout_marginBottom="8dp" />
+
+                <TextView
+                    android:id="@+id/tvCurrentLimit"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="R 500,000.00"
+                    android:textSize="32sp"
+                    android:textStyle="bold"
+                    android:textColor="?android:attr/textColorPrimary"
+                    android:layout_marginBottom="16dp" />
+
+            </LinearLayout>
+
+            <!-- Update Limit Card -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="?android:attr/colorBackground"
+                android:padding="20dp"
+                android:elevation="2dp"
+                android:layout_marginBottom="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Update Monthly Limit"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="?android:attr/textColorPrimary"
+                    android:layout_marginBottom="16dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="New Limit (Rands)"
+                    android:textStyle="bold"
+                    android:textSize="14sp"
+                    android:layout_marginBottom="8dp"
+                    android:contentDescription="New limit amount label" />
+
+                <EditText
+                    android:id="@+id/etNewLimit"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Enter amount (e.g., 100000)"
+                    android:inputType="numberDecimal"
+                    android:background="@drawable/input_field_background"
+                    android:padding="16dp"
+                    android:layout_marginBottom="16dp"
+                    android:importantForAccessibility="yes"
+                    android:contentDescription="Enter new EAP limit amount" />
+
+                <!-- Removed previous max cap note to reflect unlimited configurable limit -->
+
+                <Button
+                    android:id="@+id/btnUpdateLimit"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:text="Update Limit"
+                    android:textColor="?attr/headerTitleTextColor"
+                    android:textStyle="bold"
+                    android:textSize="16sp"
+                    android:background="@drawable/green_button_background"
+                    android:contentDescription="Update EAP limit button" />
+
+            </LinearLayout>
+
+            <!-- Quick Presets Card -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="?android:attr/colorBackground"
+                android:padding="20dp"
+                android:elevation="2dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Quick Presets"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="?android:attr/textColorPrimary"
+                    android:layout_marginBottom="16dp" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginBottom="12dp">
+
+                    <Button
+                        android:id="@+id/btnPreset50k"
+                        android:layout_width="0dp"
+                        android:layout_height="48dp"
+                        android:layout_weight="1"
+                        android:text="R 50,000"
+                        android:textSize="12sp"
+                        android:background="@drawable/outline_button_background"
+                        android:textColor="?android:attr/textColorPrimary"
+                        android:layout_marginEnd="8dp"
+                        android:contentDescription="Set limit to 50,000 Rands" />
+
+                    <Button
+                        android:id="@+id/btnPreset100k"
+                        android:layout_width="0dp"
+                        android:layout_height="48dp"
+                        android:layout_weight="1"
+                        android:text="R 100,000"
+                        android:textSize="12sp"
+                        android:background="@drawable/outline_button_background"
+                        android:textColor="?android:attr/textColorPrimary"
+                        android:layout_marginStart="8dp"
+                        android:contentDescription="Set limit to 100,000 Rands" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <Button
+                        android:id="@+id/btnPreset250k"
+                        android:layout_width="0dp"
+                        android:layout_height="48dp"
+                        android:layout_weight="1"
+                        android:text="R 250,000"
+                        android:textSize="12sp"
+                        android:background="@drawable/outline_button_background"
+                        android:textColor="?android:attr/textColorPrimary"
+                        android:layout_marginEnd="8dp"
+                        android:contentDescription="Set limit to 250,000 Rands" />
+
+                    <Button
+                        android:id="@+id/btnPreset500k"
+                        android:layout_width="0dp"
+                        android:layout_height="48dp"
+                        android:layout_weight="1"
+                        android:text="R 500,000"
+                        android:textSize="12sp"
+                        android:background="@drawable/outline_button_background"
+                        android:textColor="?android:attr/textColorPrimary"
+                        android:layout_marginStart="8dp"
+                        android:contentDescription="Set limit to 500,000 Rands" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</LinearLayout>
+

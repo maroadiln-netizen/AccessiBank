@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="?android:attr/colorBackground"
+    android:importantForAccessibility="yes"
+    android:fitsSystemWindows="false">
+
+    <!-- Header Bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="?attr/colorHeaderSurface"
+        android:paddingTop="48dp"
+        android:paddingBottom="16dp"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:minHeight="88dp">
+
+        <!-- Back Button -->
+        <ImageView
+            android:id="@+id/ivBack"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@drawable/ic_arrow_back"
+            android:background="?android:attr/selectableItemBackgroundBorderless"
+            app:tint="?attr/headerTitleTextColor"
+            android:padding="8dp"
+            android:contentDescription="Back"
+            android:clickable="true"
+            android:focusable="true"
+            />
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Card Management"
+            android:textColor="?attr/headerTitleTextColor"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:gravity="center" />
+
+        <!-- Empty space for perfect centering -->
+        <View
+            android:layout_width="40dp"
+            android:layout_height="40dp" />
+
+    </LinearLayout>
+
+    <!-- Main Content -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Add Card Button -->
+            <Button
+                android:id="@+id/btnAddCard"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:text="+ Create New Virtual Card"
+                android:textColor="?attr/headerTitleTextColor"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:background="@drawable/green_button_background"
+                android:layout_marginBottom="16dp"
+                android:contentDescription="Create new virtual card button" />
+
+            <!-- Cards Title -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Your Cards"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="?android:attr/textColorPrimary"
+                android:layout_marginBottom="16dp" />
+
+            <!-- Cards RecyclerView -->
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rvCards"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:contentDescription="List of your cards"
+                android:scrollbars="vertical" />
+
+            <TextView
+                android:id="@+id/tvEmptyCards"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="No cards yet. Create your first virtual card!"
+                android:gravity="center"
+                android:padding="24dp"
+                android:background="?android:attr/colorBackground"
+                android:elevation="2dp"
+                android:visibility="gone"
+                android:contentDescription="No cards to display" />
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</LinearLayout>
+

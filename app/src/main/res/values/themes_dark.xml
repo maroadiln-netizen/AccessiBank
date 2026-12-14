@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark Theme - Original Dark Theme -->
+    <style name="Theme.AccessiBank.Dark" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Primary Colors -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryDark">@color/primary</item>
+        <item name="colorAccent">@color/primary</item>
+
+        <!-- Background Colors -->
+        <item name="android:colorBackground">@color/raisin_black</item>
+        <item name="android:windowBackground">@color/raisin_black</item>
+        <item name="colorSurface">@color/davy_gray</item>
+        <item name="colorOnSurface">@color/white</item>
+        <item name="colorOnBackground">@color/white</item>
+
+        <!-- Header surface -->
+        <item name="colorHeaderSurface">@color/header_surface_dark</item>
+
+        <!-- Button backgrounds -->
+        <item name="buttonBgBlue">@drawable/blue_button_background</item>
+        <item name="buttonBgRed">@drawable/red_button_background</item>
+        <item name="buttonBgGreen">@drawable/green_button_background</item>
+        <item name="buttonBgCyan">@drawable/blue_button_background</item>
+        <item name="buttonBgMagenta">@drawable/red_button_background</item>
+
+        <!-- PIN keypad background -->
+        <item name="pinButtonBackground">@drawable/pin_button_background_dark</item>
+
+        <!-- Dashboard balance card background -->
+        <item name="balanceCardBackground">@drawable/balance_card_background</item>
+
+        <!-- Balance card text color -->
+        <item name="balanceCardTextColor">@color/white</item>
+
+        <!-- Button text color -->
+        <item name="buttonTextColor">@color/white</item>
+
+        <!-- FAB colors -->
+        <item name="fabBackgroundColor">@color/button_background</item>
+        <item name="fabIconColor">@color/white</item>
+
+        <!-- PIN page fingerprint icon color (WHITE for dark mode) -->
+        <item name="pinFingerprintIconColor">#FFFFFFFF</item>
+        
+        <!-- PIN page backspace icon color (WHITE for dark mode) -->
+        <item name="pinBackspaceIconColor">@color/white</item>
+        
+        <!-- Button backgrounds -->
+        <item name="buttonSecondaryBackground">@drawable/button_secondary</item>
+        <item name="buttonPrimaryBackground">@drawable/button_primary</item>
+        
+        <!-- Outline button background -->
+        <item name="outlineButtonBackground">@drawable/outline_button_background</item>
+
+        <!-- Icon tint colors -->
+        <item name="iconTintColor">@color/white</item>
+        <item name="headerIconTintColor">@color/white</item>
+        <item name="bankIconTintColor">@color/white</item>
+        <item name="menuIconTintColor">@color/white</item>
+
+        <!-- Text colors -->
+        <item name="errorTextColor">@color/error</item>
+        <item name="successTextColor">@color/green</item>
+
+        <!-- Border color -->
+        <item name="borderColor">@color/border_light</item>
+
+        <!-- Card surface color -->
+        <item name="cardSurfaceColor">@color/davy_gray</item>
+
+        <!-- Header title text color -->
+        <item name="headerTitleTextColor">@color/white</item>
+
+        <!-- Button styles -->
+        <item name="buttonStyle">@style/Button.Dark</item>
+        <item name="materialButtonStyle">@style/Button.Dark</item>
+
+        <!-- PIN Button style -->
+        <item name="pinButtonStyle">@style/PinButtonStyle.Dark</item>
+
+        <!-- PIN dot drawables -->
+        <item name="pinDotEmpty">@drawable/pin_dot_empty</item>
+        <item name="pinDotFilled">@drawable/pin_dot_filled</item>
+
+        <!-- Logo colors -->
+        <item name="accessibank_logo_color">@color/primary</item>
+        <item name="pinLoginLogoColor">@color/primary</item>
+
+        <!-- Text colors for dark mode -->
+        <item name="android:textColorPrimary">@color/white</item>
+        <item name="android:textColorSecondary">@color/white</item>
+        <item name="android:textColorHint">@color/white</item>
+
+        <!-- Status bar and navigation -->
+        <item name="android:statusBarColor">@color/raisin_black</item>
+        <item name="android:navigationBarColor">@color/raisin_black</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+
+    <!-- Dark Theme Button Style -->
+    <style name="Button.Dark" parent="Button.Base">
+        <item name="android:textColor">@color/white</item>
+        <item name="backgroundTint">@color/button_background</item>
+    </style>
+
+    <!-- Dark Theme PIN Button Style -->
+    <style name="PinButtonStyle.Dark" parent="Widget.MaterialComponents.Button">
+        <item name="android:layout_width">80dp</item>
+        <item name="android:layout_height">80dp</item>
+        <item name="android:layout_margin">8dp</item>
+        <item name="android:textSize">24sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:background">@drawable/pin_button_background_dark</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="drawableTint">@color/white</item>
+        <item name="backgroundTint">@null</item>
+    </style>
+</resources>

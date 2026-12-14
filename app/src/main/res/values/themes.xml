@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.AccessiBank" parent="Theme.AccessiBank.Light">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryDark">@color/primary_dark_light</item>
+        <item name="colorAccent">@color/primary</item>
+        
+        <!-- Header surface for light mode screens (kept as before) -->
+        <item name="colorHeaderSurface">@color/dark_surface_variant</item>
+
+        <!-- Map semantic button backgrounds to existing drawables (no visual change) -->
+        <item name="buttonBgBlue">@drawable/blue_button_background</item>
+        <item name="buttonBgRed">@drawable/red_button_background</item>
+        <item name="buttonBgGreen">@drawable/green_button_background</item>
+        <item name="buttonBgCyan">@drawable/blue_button_background</item>
+        <item name="buttonBgMagenta">@drawable/red_button_background</item>
+
+        <!-- PIN keypad background (no visual change) -->
+        <item name="pinButtonBackground">@drawable/pin_button_background</item>
+
+        <!-- Dashboard balance card background -->
+        <item name="balanceCardBackground">@drawable/balance_card_background</item>
+        
+        <!-- Balance card text color (white on dark gray) -->
+        <item name="balanceCardTextColor">@color/white</item>
+        
+        <!-- Button text color (white on dark gray) -->
+        <item name="buttonTextColor">@color/white</item>
+        
+        <!-- Primary button background for dialogs/buttons -->
+        <item name="buttonPrimaryBackground">@drawable/green_button_background</item>
+        
+        <!-- Icon tint color (black for light mode - login page, etc.) -->
+        <item name="iconTintColor">@color/black</item>
+        
+        <!-- Header icon tint color (white on dark header) -->
+        <item name="headerIconTintColor">@color/white</item>
+        
+        <!-- Bank building icon color (same as header icon) -->
+        <item name="bankIconTintColor">@color/white</item>
+        
+        <!-- Menu icon color (same as header icon) -->
+        <item name="menuIconTintColor">@color/white</item>
+        
+        <!-- Error text color -->
+        <item name="errorTextColor">@color/error</item>
+        
+        <!-- Success/positive text color -->
+        <item name="successTextColor">@color/green</item>
+        
+        <!-- Border color -->
+        <item name="borderColor">@color/border_light</item>
+        
+        <!-- Card/Dropdown surface color -->
+        <item name="cardSurfaceColor">@color/dark_surface</item>
+        
+        <!-- Header title text color (white on dark gray) -->
+        <item name="headerTitleTextColor">@color/white</item>
+
+        <!-- Button styles to override Material Design defaults -->
+        <item name="buttonStyle">@style/Button.Light</item>
+        <item name="materialButtonStyle">@style/Button.Light</item>
+        
+        <!-- PIN Button style mapping -->
+        <item name="pinButtonStyle">@style/PinButtonStyle.Base</item>
+        
+        <!-- PIN dot drawables -->
+        <item name="pinDotEmpty">@drawable/pin_dot_empty</item>
+        <item name="pinDotFilled">@drawable/pin_dot_filled</item>
+        
+        <!-- AccessiBank logo color (same as login button in light mode) -->
+        <item name="accessibank_logo_color">@color/button_background</item>
+        
+        <!-- PIN login page logo color (same as main logo) -->
+        <item name="pinLoginLogoColor">@color/button_background</item>
+    </style>
+    
+    <!-- Base Button Style - Inherited by theme-specific styles -->
+    <style name="Button.Base" parent="Widget.MaterialComponents.Button">
+        <item name="android:textColor">?attr/buttonTextColor</item>
+        <item name="backgroundTint">@color/button_background</item>
+    </style>
+    
+    <!-- Base PIN Button Style - Inherited by theme-specific styles -->
+    <style name="PinButtonStyle.Base" parent="Widget.MaterialComponents.Button">
+        <item name="android:layout_width">80dp</item>
+        <item name="android:layout_height">80dp</item>
+        <item name="android:layout_margin">8dp</item>
+        <item name="android:textSize">24sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">?attr/buttonTextColor</item>
+        <item name="android:background">@drawable/pin_button_background</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="drawableTint">?attr/buttonTextColor</item>
+    </style>
+    
+</resources>

@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- High Contrast Theme - WCAG AAA Compliant -->
+    <style name="Theme.AccessiBank.HighContrast" parent="Theme.MaterialComponents.NoActionBar">
+        <!-- Primary brand color - Bright Yellow for maximum contrast -->
+        <item name="colorPrimary">@color/hc_primary</item>
+        <item name="colorPrimaryDark">@color/hc_primary_dark</item>
+        <item name="colorPrimaryVariant">@color/hc_primary_dark</item>
+        <item name="colorOnPrimary">@color/hc_black</item>
+        
+        <!-- Secondary brand color - Cyan for secondary elements -->
+        <item name="colorSecondary">@color/hc_accent</item>
+        <item name="colorSecondaryVariant">@color/hc_accent</item>
+        <item name="colorOnSecondary">@color/hc_black</item>
+        
+        <!-- Background colors - Pure black -->
+        <item name="android:colorBackground">@color/hc_background</item>
+        <item name="android:windowBackground">@color/hc_background</item>
+        <item name="colorSurface">@color/hc_surface</item>
+        <item name="colorOnSurface">@color/hc_text_primary</item>
+        <item name="colorOnBackground">@color/hc_text_primary</item>
+
+        <!-- Header surface for high contrast screens (bright for separation) -->
+        <item name="colorHeaderSurface">@color/hc_dark_surface_variant</item>
+
+        <!-- Map semantic button backgrounds to high contrast drawables (only in HC) -->
+        <item name="buttonBgBlue">@drawable/blue_button_background_high_contrast</item>
+        <item name="buttonBgRed">@drawable/red_button_background_high_contrast</item>
+        <item name="buttonBgGreen">@drawable/green_button_background_high_contrast</item>
+        <item name="buttonBgCyan">@drawable/cyan_button_background_high_contrast</item>
+        <item name="buttonBgMagenta">@drawable/magenta_button_background_high_contrast</item>
+        
+        <!-- Button backgrounds for high contrast -->
+        <item name="buttonSecondaryBackground">@drawable/button_secondary_high_contrast</item>
+        <item name="buttonPrimaryBackground">@drawable/button_primary_high_contrast</item>
+        
+        <!-- Outline button background for high contrast -->
+        <item name="outlineButtonBackground">@drawable/outline_button_background_high_contrast</item>
+
+        <!-- PIN keypad background -->
+        <item name="pinButtonBackground">@drawable/pin_button_background</item>
+
+        <!-- Dashboard balance card background -->
+        <item name="balanceCardBackground">@drawable/balance_card_background_high_contrast</item>
+        
+        <!-- Balance card text color (BLACK on yellow) -->
+        <item name="balanceCardTextColor">@color/hc_black</item>
+        
+        <!-- Button text color (black on yellow for high contrast readability) -->
+        <item name="buttonTextColor">@color/hc_black</item>
+        
+        <!-- FAB colors -->
+        <item name="fabBackgroundColor">@color/hc_yellow</item>
+        <item name="fabIconColor">@color/hc_black</item>
+        
+        <!-- PIN page fingerprint icon color (YELLOW for high contrast visibility) -->
+        <item name="pinFingerprintIconColor">@color/hc_yellow</item>
+        
+        <!-- PIN page backspace icon color (YELLOW for high contrast visibility) -->
+        <item name="pinBackspaceIconColor">@color/hc_yellow</item>
+        
+        <!-- Icon tint color (WHITE for high contrast visibility) -->
+        <item name="iconTintColor">@color/hc_white</item>
+        
+        <!-- Header icon tint color (BLACK on yellow header) -->
+        <item name="headerIconTintColor">@color/hc_black</item>
+        
+        <!-- Bank building icon color (BLACK in high contrast) -->
+        <item name="bankIconTintColor">@color/hc_black</item>
+        
+        <!-- Menu icon color (BLACK in high contrast) -->
+        <item name="menuIconTintColor">@color/hc_black</item>
+        
+        <!-- Error text color (WHITE for visibility) -->
+        <item name="errorTextColor">@color/hc_white</item>
+        
+        <!-- Success/positive text color (WHITE for visibility) -->
+        <item name="successTextColor">@color/hc_white</item>
+        
+        <!-- Border color (WHITE for visibility) -->
+        <item name="borderColor">@color/hc_white</item>
+        
+        <!-- AccessiBank logo color (BLACK in high contrast for visibility) -->
+        <item name="accessibank_logo_color">@color/hc_black</item>
+        
+        <!-- PIN login page logo color (YELLOW in high contrast) -->
+        <item name="pinLoginLogoColor">@color/hc_yellow</item>
+        
+        <!-- Card/Dropdown surface color (dark gray for HC) -->
+        <item name="cardSurfaceColor">@color/hc_surface</item>
+        
+        <!-- Header title text color (BLACK on yellow) -->
+        <item name="headerTitleTextColor">@color/hc_black</item>
+        
+        <!-- Text colors - Pure white on black -->
+        <item name="android:textColorPrimary">@color/hc_text_primary</item>
+        <item name="android:textColorSecondary">@color/hc_text_secondary</item>
+        <item name="android:textColorHint">@color/hc_text_hint</item>
+        
+        
+        
+        <!-- Status bar and navigation -->
+        <item name="android:statusBarColor">@color/hc_background</item>
+        <item name="android:navigationBarColor">@color/hc_background</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        
+        <!-- Buttons and interactive elements -->
+        <item name="buttonStyle">@style/HighContrastButton</item>
+        <item name="materialButtonStyle">@style/HighContrastButton</item>
+        
+    <!-- PIN Button style mapping -->
+    <item name="pinButtonStyle">@style/PinButtonStyle.Base</item>
+        
+        <!-- PIN dot drawables -->
+        <item name="pinDotEmpty">@drawable/pin_dot_empty_high_contrast</item>
+        <item name="pinDotFilled">@drawable/pin_dot_filled_high_contrast</item>
+        
+        <!-- Card and dialog colors -->
+        <item name="cardViewStyle">@style/CardView.HighContrast</item>
+        <item name="android:alertDialogTheme">@style/AlertDialog.HighContrast</item>
+    </style>
+    
+    <!-- High Contrast Button Style -->
+    <style name="HighContrastButton" parent="Widget.MaterialComponents.Button">
+        <item name="android:textColor">@color/hc_black</item>
+        <item name="backgroundTint">@color/hc_primary</item>
+        <item name="android:textColor">@color/hc_black</item>
+        <item name="strokeColor">@color/hc_white</item>
+        <item name="strokeWidth">3dp</item>
+    </style>
+    
+    <!-- High Contrast Text Button Style (no outline) -->
+    <style name="HighContrastTextButton" parent="Widget.MaterialComponents.Button.TextButton">
+        <item name="android:textColor">@color/hc_white</item>
+        <item name="backgroundTint">@android:color/transparent</item>
+        <item name="strokeColor">@android:color/transparent</item>
+        <item name="strokeWidth">0dp</item>
+    </style>
+    
+    <!-- Card View Style for High Contrast Mode -->
+    <style name="CardView.HighContrast" parent="CardView">
+        <item name="cardBackgroundColor">@color/hc_background</item>
+        <item name="cardElevation">0dp</item>
+        <item name="cardCornerRadius">0dp</item>
+        <item name="strokeColor">@color/hc_white</item>
+        <item name="strokeWidth">2dp</item>
+    </style>
+    
+    <!-- Alert Dialog Style for High Contrast Mode -->
+    <style name="AlertDialog.HighContrast" parent="ThemeOverlay.MaterialComponents.Dialog.Alert">
+        <item name="android:windowBackground">@color/hc_background</item>
+        <item name="android:textColorPrimary">@color/hc_text_primary</item>
+        <item name="android:textColorSecondary">@color/hc_text_secondary</item>
+        <item name="android:textColor">@color/hc_text_primary</item>
+        <item name="colorAccent">@color/hc_primary</item>
+        <item name="buttonBarPositiveButtonStyle">@style/HighContrastButton</item>
+        <item name="buttonBarNegativeButtonStyle">@style/HighContrastButton</item>
+    </style>
+    
+    <!-- PIN Button Style for High Contrast -->
+    <style name="PinButtonStyle.HighContrast">
+        <item name="android:layout_width">80dp</item>
+        <item name="android:layout_height">80dp</item>
+        <item name="android:layout_margin">8dp</item>
+        <item name="android:textSize">24sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/hc_black</item>
+        <item name="android:background">@drawable/pin_button_background_high_contrast</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+    </style>
+</resources>
+

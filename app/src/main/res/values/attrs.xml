@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Theme-scoped attributes to allow swapping resources per theme (light/dark/high-contrast) -->
+    <attr name="colorHeaderSurface" format="reference|color" />
+
+    <!-- Button background drawables by semantic color -->
+    <attr name="buttonBgBlue" format="reference" />
+    <attr name="buttonBgRed" format="reference" />
+    <attr name="buttonBgGreen" format="reference" />
+    <attr name="buttonBgCyan" format="reference" />
+    <attr name="buttonBgMagenta" format="reference" />
+
+    <!-- PIN keypad button background -->
+    <attr name="pinButtonBackground" format="reference" />
+
+    <!-- Dashboard balance card background drawable -->
+    <attr name="balanceCardBackground" format="reference" />
+    
+    <!-- Balance card text color -->
+    <attr name="balanceCardTextColor" format="reference|color" />
+    
+    <!-- Button text color (for quick action buttons) -->
+    <attr name="buttonTextColor" format="reference|color" />
+    
+    <!-- Icon tint color (for icons on light backgrounds) -->
+    <attr name="iconTintColor" format="reference|color" />
+    
+    <!-- Header icon tint color (for icons on dark header backgrounds) -->
+    <attr name="headerIconTintColor" format="reference|color" />
+    
+    <!-- Dropdown/Card surface color -->
+    <attr name="cardSurfaceColor" format="reference|color" />
+    
+    <!-- Header title text color (for titles on colored headers) -->
+    <attr name="headerTitleTextColor" format="reference|color" />
+    
+    <!-- PIN Button style -->
+    <attr name="pinButtonStyle" format="reference" />
+    
+    <!-- PIN dot drawables -->
+    <attr name="pinDotEmpty" format="reference" />
+    <attr name="pinDotFilled" format="reference" />
+    
+    <!-- AccessiBank logo color -->
+    <attr name="accessibank_logo_color" format="reference|color" />
+    
+    <!-- PIN login page AccessiBank logo color -->
+    <attr name="pinLoginLogoColor" format="reference|color" />
+    
+    <!-- Bank building icon color -->
+    <attr name="bankIconTintColor" format="reference|color" />
+    
+    <!-- Menu icon color -->
+    <attr name="menuIconTintColor" format="reference|color" />
+    
+    <!-- Error text color -->
+    <attr name="errorTextColor" format="reference|color" />
+    
+    <!-- Success/positive text color -->
+    <attr name="successTextColor" format="reference|color" />
+    
+    <!-- Border color -->
+    <attr name="borderColor" format="reference|color" />
+    
+    <!-- FAB colors -->
+    <attr name="fabBackgroundColor" format="reference|color" />
+    <attr name="fabIconColor" format="reference|color" />
+    
+    <!-- PIN page fingerprint icon color -->
+    <attr name="pinFingerprintIconColor" format="reference|color" />
+    
+    <!-- PIN page backspace icon color -->
+    <attr name="pinBackspaceIconColor" format="reference|color" />
+    
+    <!-- Button backgrounds for high contrast -->
+    <attr name="buttonSecondaryBackground" format="reference" />
+    <attr name="buttonPrimaryBackground" format="reference" />
+    
+    <!-- Outline button background for virtual card labels -->
+    <attr name="outlineButtonBackground" format="reference" />
+</resources>
+
+

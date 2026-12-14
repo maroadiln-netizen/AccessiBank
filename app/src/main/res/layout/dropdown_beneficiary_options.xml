@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/dropdown_background"
+    android:elevation="8dp"
+    android:padding="8dp"
+    android:minWidth="120dp">
+
+    <TextView
+        android:id="@+id/tvEdit"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Edit"
+        android:textColor="?android:attr/textColorPrimary"
+        android:textSize="14sp"
+        android:padding="12dp"
+        android:background="?android:attr/selectableItemBackground"
+        android:drawableStart="@drawable/ic_edit"
+        android:drawablePadding="8dp"
+        android:gravity="center_vertical"
+        android:contentDescription="Edit beneficiary"
+        android:clickable="true"
+        android:focusable="true" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="?android:attr/colorControlHighlight"
+        android:layout_marginVertical="4dp" />
+
+    <TextView
+        android:id="@+id/tvDelete"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Delete"
+        android:textColor="@android:color/holo_red_dark"
+        android:textSize="14sp"
+        android:padding="12dp"
+        android:background="?android:attr/selectableItemBackground"
+        android:drawableStart="@drawable/ic_delete"
+        android:drawablePadding="8dp"
+        android:gravity="center_vertical"
+        android:contentDescription="Delete beneficiary"
+        android:clickable="true"
+        android:focusable="true" />
+
+</LinearLayout>

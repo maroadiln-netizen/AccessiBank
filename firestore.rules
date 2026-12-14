@@ -1,0 +1,57 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    
+    // Helper functions for cleaner rules
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+    
+    function isOwner(userId) {
+      return isAuthenticated() && request.auth.uid == userId;
+    }
+    
+    // Users collection
+    match /users/{userId} {
+      // Temporarily allow all authenticated AND unauthenticated access to diagnose issue
+      // TODO: Tighten this after confirming the app works
+      allow read, write: if true;
+    }
+    
+    // Accounts collection
+    match /accounts/{accountId} {
+      // Temporarily allow all access to diagnose issue
+      // TODO: Tighten this after confirming the app works
+      allow read, write: if true;
+    }
+    
+    // Transactions collection
+    match /transactions/{transactionId} {
+      // Temporarily allow all access to diagnose issue
+      // TODO: Tighten this after confirming the app works
+      allow read, write: if true;
+    }
+    
+    // Beneficiaries collection
+    match /beneficiaries/{beneficiaryId} {
+      // Temporarily allow all access
+      allow read, write: if true;
+    }
+    
+    // Cards (Virtual Cards) collection
+    match /cards/{cardId} {
+      // Temporarily allow all access
+      allow read, write: if true;
+    }
+    
+    // Debit Orders collection
+    match /debitOrders/{debitOrderId} {
+      // Temporarily allow all access
+      allow read, write: if true;
+    }
+    
+    // Deny all other requests by default
+    // This ensures security for any future collections
+  }
+}

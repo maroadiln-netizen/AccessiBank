@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@drawable/dialog_background_rounded">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="16dp">
+
+        <ImageView
+            android:id="@+id/ivChoiceIcon"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:src="@drawable/ic_more_vert"
+            android:layout_marginEnd="12dp"
+            android:contentDescription="Dialog icon"
+            android:tint="?android:attr/textColorPrimary" />
+
+        <TextView
+            android:id="@+id/tvChoiceTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Select Option"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="?attr/buttonTextColor" />
+
+    </LinearLayout>
+
+    <RadioGroup
+        android:id="@+id/rgChoices"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="24dp">
+        <!-- Radio buttons will be added programmatically -->
+    </RadioGroup>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="end">
+
+        <Button
+            android:id="@+id/btnChoiceCancel"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:text="Cancel"
+            android:textColor="?android:attr/textColorSecondary"
+            android:textStyle="bold"
+            android:background="@drawable/button_secondary"
+            android:paddingStart="24dp"
+            android:paddingEnd="24dp"
+            android:layout_marginEnd="8dp" />
+
+        <Button
+            android:id="@+id/btnChoiceApply"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:text="Apply"
+            android:textColor="?attr/buttonTextColor"
+            android:textStyle="bold"
+            android:background="@drawable/button_primary"
+            android:paddingStart="24dp"
+            android:paddingEnd="24dp" />
+
+    </LinearLayout>
+
+</LinearLayout>
+

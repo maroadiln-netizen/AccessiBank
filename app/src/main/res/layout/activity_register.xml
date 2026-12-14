@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?android:attr/colorBackground"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:importantForAccessibility="yes">
+
+    <!-- Main Content -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp"
+            android:gravity="center">
+
+            <!-- Registration Card -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/login_card_background"
+                android:padding="32dp"
+                android:elevation="4dp">
+
+                <!-- Branding Section -->
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_gravity="center_horizontal"
+                    android:layout_marginBottom="32dp">
+
+                    <ImageView
+                        android:layout_width="48dp"
+                        android:layout_height="48dp"
+                        android:src="@drawable/ic_bank_building"
+                        android:layout_marginEnd="12dp"
+                        android:contentDescription="Bank building logo" />
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="AccessiBank"
+                            android:textSize="28sp"
+                            android:textStyle="bold"
+                            android:textColor="?android:attr/textColorPrimary" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Create New Account"
+                            android:textSize="14sp"
+                            android:textColor="?android:attr/textColorSecondary" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+                <!-- Username Field -->
+                <TextView
+                    android:id="@+id/lblUsername"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Username"
+                    android:textStyle="bold"
+                    android:textSize="16sp"
+                    android:layout_marginBottom="8dp"
+                    android:labelFor="@id/etUsername"
+                    android:contentDescription="Username label" />
+
+                <EditText
+                    android:id="@+id/etUsername"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Enter your username (Required)"
+                    android:inputType="text"
+                    android:background="@drawable/input_field_background_auth"
+                    android:padding="16dp"
+                    android:layout_marginBottom="16dp"
+                    android:importantForAccessibility="yes"
+                    android:contentDescription="Enter your username, required field"
+                    android:nextFocusDown="@id/etEmail" />
+
+                <!-- Email Field -->
+                <TextView
+                    android:id="@+id/lblEmail"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Email Address"
+                    android:textStyle="bold"
+                    android:textSize="16sp"
+                    android:layout_marginBottom="8dp"
+                    android:labelFor="@id/etEmail"
+                    android:contentDescription="Email address label" />
+
+                <EditText
+                    android:id="@+id/etEmail"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Enter your email address (Required)"
+                    android:inputType="textEmailAddress"
+                    android:background="@drawable/input_field_background_auth"
+                    android:padding="16dp"
+                    android:layout_marginBottom="16dp"
+                    android:importantForAccessibility="yes"
+                    android:contentDescription="Enter your email address, required field"
+                    android:nextFocusDown="@id/etPhone" />
+
+                <!-- Phone Field -->
+                <TextView
+                    android:id="@+id/lblPhone"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Phone Number"
+                    android:textStyle="bold"
+                    android:textSize="16sp"
+                    android:layout_marginBottom="8dp"
+                    android:labelFor="@id/etPhone"
+                    android:contentDescription="Phone number label" />
+
+                <EditText
+                    android:id="@+id/etPhone"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Enter your phone number (Required)"
+                    android:inputType="phone"
+                    android:background="@drawable/input_field_background_auth"
+                    android:padding="16dp"
+                    android:layout_marginBottom="16dp"
+                    android:importantForAccessibility="yes"
+                    android:contentDescription="Enter your phone number, required field"
+                    android:nextFocusDown="@id/etPassword" />
+
+                <!-- Password Field -->
+                <TextView
+                    android:id="@+id/lblPassword"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Password"
+                    android:textStyle="bold"
+                    android:textSize="16sp"
+                    android:layout_marginBottom="8dp"
+                    android:labelFor="@id/etPassword"
+                    android:contentDescription="Password label" />
+
+                <EditText
+                    android:id="@+id/etPassword"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Enter your password (Required)"
+                    android:inputType="textPassword"
+                    android:background="@drawable/input_field_background_auth"
+                    android:padding="16dp"
+                    android:layout_marginBottom="16dp"
+                    android:importantForAccessibility="yes"
+                    android:contentDescription="Enter your password, required field"
+                    android:nextFocusDown="@id/etConfirmPassword" />
+
+                <!-- Confirm Password Field -->
+                <TextView
+                    android:id="@+id/lblConfirmPassword"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Confirm Password"
+                    android:textStyle="bold"
+                    android:textSize="16sp"
+                    android:layout_marginBottom="8dp"
+                    android:labelFor="@id/etConfirmPassword"
+                    android:contentDescription="Confirm password label" />
+
+                <EditText
+                    android:id="@+id/etConfirmPassword"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Confirm your password (Required)"
+                    android:inputType="textPassword"
+                    android:background="@drawable/input_field_background_auth"
+                    android:padding="16dp"
+                    android:layout_marginBottom="24dp"
+                    android:importantForAccessibility="yes"
+                    android:contentDescription="Confirm your password, required field"
+                    android:nextFocusDown="@id/btnRegister" />
+
+                <!-- Register Button -->
+                <Button
+                    android:id="@+id/btnRegister"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:text="Create Account"
+                    android:textColor="?attr/buttonTextColor"
+                    android:textStyle="bold"
+                    android:textSize="16sp"
+                    android:background="@drawable/green_button_background"
+                    android:layout_marginBottom="24dp"
+                    android:contentDescription="Create account button" />
+
+                <!-- Footer Links -->
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_gravity="center_horizontal">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Already have an account?"
+                        android:textColor="?android:attr/textColorSecondary"
+                        android:textSize="14sp" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text=" | "
+                        android:textColor="?android:attr/textColorSecondary"
+                        android:textSize="14sp"
+                        android:layout_marginHorizontal="4dp" />
+
+                    <TextView
+                        android:id="@+id/tvSignIn"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Sign In"
+                        android:textColor="?android:attr/textColorPrimary"
+                        android:textSize="14sp"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:background="?android:attr/selectableItemBackground"
+                        android:padding="8dp"
+                        android:contentDescription="Sign in link" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</LinearLayout>
+
+    <!-- T2: Skip navigation overlay -->
+    <include
+        layout="@layout/include_skip_navigation"
+        android:layout_gravity="top|start"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp" />
+
+</FrameLayout>

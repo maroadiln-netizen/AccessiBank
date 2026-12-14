@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Internet and network permissions -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    
+    <!-- Notification permissions -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    
+    <!-- Biometric authentication permission -->
+    <uses-permission android:name="android.permission.USE_BIOMETRIC" />
+
+    <application
+        android:name=".AccessiBankApplication"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AccessiBank"
+        android:networkSecurityConfig="@xml/network_security_config">
+        
+        <!-- Firebase Cloud Messaging Service -->
+        <service
+            android:name=".notification.AccessiBankMessagingService"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+            </intent-filter>
+        </service>
+        
+        <activity
+            android:name=".SettingsActivity"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.AccessiBank">
+            <meta-data
+                android:name="android.support.PARENT_ACTIVITY"
+                android:value=".FirestoreDashboardActivity" />
+        </activity>
+        
+        <activity
+            android:name=".AccessibilityActivity"
+            android:exported="false"
+            android:label="Accessibility"
+            android:theme="@style/Theme.AccessiBank">
+            <meta-data
+                android:name="android.support.PARENT_ACTIVITY"
+                android:value=".SettingsActivity" />
+        </activity>
+        <activity
+            android:name=".FirestoreMainActivity"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.AccessiBank">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".FirestoreDashboardActivity"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.AccessiBank">
+            <meta-data
+                android:name="android.support.PARENT_ACTIVITY"
+                android:value=".FirestoreMainActivity" />
+        </activity>
+        <activity
+            android:name=".FirestoreTransferActivity"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.AccessiBank">
+            <meta-data
+                android:name="android.support.PARENT_ACTIVITY"
+                android:value=".FirestoreDashboardActivity" />
+        </activity>
+        <activity
+            android:name=".FirestoreTransactionsActivity"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.AccessiBank">
+            <meta-data
+                android:name="android.support.PARENT_ACTIVITY"
+                android:value=".FirestoreDashboardActivity" />
+        </activity>
+        <activity
+            android:name=".FirestoreRegisterActivity"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.AccessiBank">
+            <meta-data
+                android:name="android.support.PARENT_ACTIVITY"
+                android:value=".FirestoreMainActivity" />
+        </activity>
+        <activity
+            android:name=".UserProfileActivity"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.AccessiBank">
+            <meta-data
+                android:name="android.support.PARENT_ACTIVITY"
+                android:value=".FirestoreDashboardActivity" />
+        </activity>
+        <activity
+            android:name=".CardManagementActivity"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.AccessiBank">
+            <meta-data
+                android:name="android.support.PARENT_ACTIVITY"
+                android:value=".FirestoreDashboardActivity" />
+        </activity>
+        <activity
+            android:name=".EapLimitsActivity"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.AccessiBank">
+            <meta-data
+                android:name="android.support.PARENT_ACTIVITY"
+                android:value=".FirestoreDashboardActivity" />
+        </activity>
+        <activity
+            android:name=".DebitOrdersActivity"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.AccessiBank">
+            <meta-data
+                android:name="android.support.PARENT_ACTIVITY"
+                android:value=".FirestoreDashboardActivity" />
+        </activity>
+        <activity
+            android:name=".BeneficiariesActivity"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.AccessiBank">
+            <meta-data
+                android:name="android.support.PARENT_ACTIVITY"
+                android:value=".FirestoreDashboardActivity" />
+        </activity>
+        <activity
+            android:name=".PayBeneficiaryActivity"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.AccessiBank">
+            <meta-data
+                android:name="android.support.PARENT_ACTIVITY"
+                android:value=".BeneficiariesActivity" />
+        </activity>
+        <activity
+            android:name=".SendMoneyActivity"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.AccessiBank">
+            <meta-data
+                android:name="android.support.PARENT_ACTIVITY"
+                android:value=".FirestoreDashboardActivity" />
+        </activity>
+        <activity
+            android:name=".MfaVerificationActivity"
+            android:exported="false"
+            android:label="Email Verification"
+            android:theme="@style/Theme.AccessiBank">
+            <meta-data
+                android:name="android.support.PARENT_ACTIVITY"
+                android:value=".FirestoreMainActivity" />
+        </activity>
+        <activity
+            android:name=".PinSetupActivity"
+            android:exported="false"
+            android:label="Set Up PIN"
+            android:theme="@style/Theme.AccessiBank">
+            <meta-data
+                android:name="android.support.PARENT_ACTIVITY"
+                android:value=".FirestoreMainActivity" />
+        </activity>
+        <!-- TEMP-DURESS -->
+        <activity
+            android:name=".DuressPinSetupActivity"
+            android:exported="false"
+            android:label="Duress PIN"
+            android:theme="@style/Theme.AccessiBank">
+            <meta-data
+                android:name="android.support.PARENT_ACTIVITY"
+                android:value=".FirestoreMainActivity" />
+        </activity>
+        <activity
+            android:name=".PinEntryActivity"
+            android:exported="false"
+            android:label="Enter PIN"
+            android:theme="@style/Theme.AccessiBank"
+            android:launchMode="singleTask">
+            <meta-data
+                android:name="android.support.PARENT_ACTIVITY"
+                android:value=".FirestoreMainActivity" />
+        </activity>
+        <activity
+            android:name=".SupportActivity"
+            android:exported="false"
+            android:label="Report a Problem"
+            android:theme="@style/Theme.AccessiBank">
+            <meta-data
+                android:name="android.support.PARENT_ACTIVITY"
+                android:value=".SettingsActivity" />
+        </activity>
+        
+        
+    </application>
+
+</manifest>

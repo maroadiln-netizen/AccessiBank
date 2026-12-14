@@ -1,0 +1,66 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="32"
+    android:viewportHeight="32">
+    
+    <!-- Finger outline - larger, more defined shape -->
+    <path
+        android:fillColor="?android:attr/textColorPrimary"
+        android:pathData="M16,3C11.03,3 7,7.03 7,12c0,2.32 0.76,4.47 2.05,6.19C10.39,20.69 12,23.73 12,27.33c0,2.58 2.09,4.67 4.67,4.67s4.67,-2.09 4.67,-4.67c0,-3.6 1.61,-6.64 3.28,-9.14C25.91,16.47 26.67,14.32 26.67,12C26.67,7.03 22.64,3 16,3z"/>
+    
+    <!-- Central whorl/core - filled oval -->
+    <path
+        android:fillColor="?android:attr/textColorPrimary"
+        android:pathData="M14,12 Q16,10 18,12 Q16,14 14,12 Z"/>
+    
+    <!-- Concentric ridges - filled ovals -->
+    <path
+        android:fillColor="?android:attr/textColorPrimary"
+        android:pathData="M12,14 Q16,11 20,14 Q16,17 12,14 Z"/>
+    
+    <path
+        android:fillColor="?android:attr/textColorPrimary"
+        android:pathData="M10,16 Q16,13 22,16 Q16,19 10,16 Z"/>
+    
+    <!-- Upper arch ridges - filled thin rectangles -->
+    <path
+        android:fillColor="?android:attr/textColorPrimary"
+        android:pathData="M9,10.5 L23,10.5 L23,11.5 L9,11.5 Z"/>
+    
+    <path
+        android:fillColor="?android:attr/textColorPrimary"
+        android:pathData="M10,8.5 L22,8.5 L22,9.5 L10,9.5 Z"/>
+    
+    <!-- Middle arch ridges -->
+    <path
+        android:fillColor="?android:attr/textColorPrimary"
+        android:pathData="M11,17.5 L21,17.5 L21,18.5 L11,18.5 Z"/>
+    
+    <path
+        android:fillColor="?android:attr/textColorPrimary"
+        android:pathData="M12,19.5 L20,19.5 L20,20.5 L12,20.5 Z"/>
+    
+    <!-- Lower horizontal ridges -->
+    <path
+        android:fillColor="?android:attr/textColorPrimary"
+        android:pathData="M11,21.5 L21,21.5 L21,22.5 L11,22.5 Z"/>
+    
+    <path
+        android:fillColor="?android:attr/textColorPrimary"
+        android:pathData="M12,23.5 L20,23.5 L20,24.5 L12,24.5 Z"/>
+    
+    <path
+        android:fillColor="?android:attr/textColorPrimary"
+        android:pathData="M13,25.5 L19,25.5 L19,26.5 L13,26.5 Z"/>
+    
+    <!-- Side detail ridges -->
+    <path
+        android:fillColor="?android:attr/textColorPrimary"
+        android:pathData="M8,15.5 L16,15.5 L16,16.5 L8,16.5 Z"/>
+    
+    <path
+        android:fillColor="?android:attr/textColorPrimary"
+        android:pathData="M16,15.5 L24,15.5 L24,16.5 L16,16.5 Z"/>
+        
+</vector>

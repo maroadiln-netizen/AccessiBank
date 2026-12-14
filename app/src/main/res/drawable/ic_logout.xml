@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    
+    <!-- Door frame (left side) -->
+    <path
+        android:fillColor="?android:attr/textColorPrimary"
+        android:pathData="M2,4 L2,20 L6,20 L6,4 Z" />
+    
+    <!-- Open door (angled) -->
+    <path
+        android:fillColor="?android:attr/textColorPrimary"
+        android:pathData="M6,4 L8,6 L8,18 L6,20 Z" />
+    
+    <!-- Arrow shaft -->
+    <path
+        android:fillColor="?android:attr/textColorPrimary"
+        android:pathData="M10,11 L16,11" />
+    
+    <!-- Arrow head -->
+    <path
+        android:fillColor="?android:attr/textColorPrimary"
+        android:pathData="M14,9 L18,11 L14,13 Z" />
+    
+    <!-- Door frame outline (right side) -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="?android:attr/textColorPrimary"
+        android:strokeWidth="2"
+        android:pathData="M8,4 L20,4 L20,20 L8,20" />
+    
+</vector>

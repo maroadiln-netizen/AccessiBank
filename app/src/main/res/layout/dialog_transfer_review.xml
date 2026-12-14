@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- T10: Accessible review dialog before confirming transfers -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@drawable/dialog_background"
+    android:importantForAccessibility="yes">
+
+    <TextView
+        android:id="@+id/tvReviewTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Review transfer"
+        android:textStyle="bold"
+        android:textSize="20sp"
+        android:textColor="?android:attr/textColorPrimary"
+        android:layout_marginBottom="12dp"
+        android:contentDescription="Review transfer details" />
+
+    <TextView
+        android:id="@+id/tvReviewSummary"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Please confirm the amount, recipient account, and description before sending."
+        android:textSize="15sp"
+        android:textColor="?android:attr/textColorPrimary"
+        android:lineSpacingExtra="4dp"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Amount"
+        android:textStyle="bold"
+        android:textColor="?android:attr/textColorPrimary"
+        android:contentDescription="Transfer amount label" />
+
+    <TextView
+        android:id="@+id/tvReviewAmount"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="R 0.00"
+        android:textSize="18sp"
+        android:textColor="?android:attr/textColorPrimary"
+        android:layout_marginBottom="12dp"
+        android:contentDescription="Transfer amount value" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Recipient"
+        android:textStyle="bold"
+        android:textColor="?android:attr/textColorPrimary"
+        android:contentDescription="Recipient account label" />
+
+    <TextView
+        android:id="@+id/tvReviewRecipient"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Account number"
+        android:textColor="?android:attr/textColorPrimary"
+        android:layout_marginBottom="12dp"
+        android:contentDescription="Recipient account value" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Transfer type"
+        android:textStyle="bold"
+        android:textColor="?android:attr/textColorPrimary"
+        android:contentDescription="Transfer type label" />
+
+    <TextView
+        android:id="@+id/tvReviewType"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Send money"
+        android:textColor="?android:attr/textColorPrimary"
+        android:layout_marginBottom="12dp"
+        android:contentDescription="Transfer type value" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Description"
+        android:textStyle="bold"
+        android:textColor="?android:attr/textColorPrimary"
+        android:contentDescription="Description label" />
+
+    <TextView
+        android:id="@+id/tvReviewDescription"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="No description provided"
+        android:textColor="?android:attr/textColorPrimary"
+        android:layout_marginBottom="20dp"
+        android:contentDescription="Description value" />
+
+    <Button
+        android:id="@+id/btnEditTransfer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Edit details"
+        android:textAllCaps="false"
+        android:layout_marginBottom="12dp"
+        android:contentDescription="Cancel review and edit transfer details" />
+
+    <Button
+        android:id="@+id/btnConfirmTransfer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Confirm &amp; send"
+        android:textAllCaps="false"
+        android:textStyle="bold"
+        android:contentDescription="Confirm transfer and send" />
+
+</LinearLayout>
+

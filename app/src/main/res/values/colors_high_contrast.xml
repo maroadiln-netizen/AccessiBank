@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- High Contrast Mode Color Palette - WCAG AAA (7:1 contrast ratio) -->
+    
+    <!-- Background Colors - Pure black for maximum contrast -->
+    <color name="hc_background">#000000</color>
+    <color name="hc_background_light">#000000</color>
+    <color name="hc_surface">#000000</color>
+    
+    <!-- Additional UI Colors for High Contrast -->
+    <color name="hc_dark_surface">#000000</color>
+    <color name="hc_dark_surface_variant">#FFFF00</color>
+    <color name="hc_dark_elevated_surface">#000000</color>
+    
+    <!-- Primary Colors - Bright yellow for maximum contrast -->
+    <color name="hc_primary">#FFFF00</color>
+    <color name="hc_primary_dark">#FFFF00</color>
+    <color name="hc_primary_light">#FFFF66</color>
+    <color name="hc_accent">#00FFFF</color>
+    
+    <!-- Additional colors for variety -->
+    <color name="hc_cyan">#00FFFF</color>
+    <color name="hc_magenta">#FF00FF</color>
+    <color name="hc_yellow">#FFFF00</color>
+    
+    <!-- Text Colors - Pure white on black -->
+    <color name="hc_text_primary">#FFFFFF</color>
+    <color name="hc_text_secondary">#FFFFFF</color>
+    <color name="hc_text_hint">#FFFFFF</color>
+    
+    <!-- Border and Divider Colors - High contrast white -->
+    <color name="hc_divider">#FFFFFF</color>
+    <color name="hc_border_light">#FFFFFF</color>
+    
+    <!-- Status Colors - High contrast -->
+    <color name="hc_green">#00FF00</color>
+    <color name="hc_error">#FF0000</color>
+    
+    <!-- System Colors -->
+    <color name="hc_white">#FFFFFF</color>
+    <color name="hc_black">#000000</color>
+    
+</resources>
+

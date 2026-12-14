@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- New Color Palette - Minimalist Dark Theme -->
+    <color name="raisin_black">#2C2C2C</color>
+    <color name="davy_gray">#4A4A4A</color>
+    <color name="glaucous">#6B7280</color>
+    <color name="savoy_blue">#374151</color>
+    <color name="mint_green">#E5E7EB</color>
+    
+    <!-- Base Colors - Used by all themes -->
+    <color name="primary">#374151</color>
+    <color name="accent">#E5E7EB</color>
+    
+    <!-- UI Colors - Base values -->
+    <color name="background">#FFFFFF</color>
+    <color name="dark_background">#2C2C2C</color>
+    <color name="dark_surface">#4A4A4A</color>
+    <color name="dark_surface_variant">#374151</color>
+    <color name="dark_elevated_surface">#4A4A4A</color>
+    <color name="header_surface_dark">#2C2C2C</color>
+    <color name="header_surface_light">#374151</color>
+    <color name="text_primary">#000000</color>
+    <color name="text_secondary">#6C757D</color>
+    <color name="text_disabled">#999999</color>
+    <color name="text_hint">#BBBBBB</color>
+    <color name="divider">#E5E7EB</color>
+    <color name="border_light">#E5E7EB</color>
+    
+    <!-- Button colors - Base values -->
+    <color name="button_background">#374151</color>
+    <color name="button_background_pressed">#1F2937</color>
+    <color name="accessibank_logo_color">#374151</color>
+    
+    <!-- Status Colors -->
+    <color name="green">#4CAF50</color>
+    <color name="error">#DC3545</color>
+    
+    <!-- System Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="light_gray">#FFF5F5F5</color>
+    
+    <!-- Legacy Colors (for compatibility) -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+</resources>

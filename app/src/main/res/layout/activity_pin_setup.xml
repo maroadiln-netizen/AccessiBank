@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="?android:attr/colorBackground"
+    tools:context=".PinSetupActivity">
+
+    <!-- TEMP-DURESS: Hidden info icon that only duress screen will reveal -->
+    <ImageView
+        android:id="@+id/ivDuressInfo"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:layout_gravity="end"
+        android:background="?android:attr/selectableItemBackgroundBorderless"
+        android:contentDescription="@string/duress_pin_tooltip"
+        android:padding="4dp"
+        android:src="@drawable/ic_help"
+        android:visibility="gone"
+        app:tint="?android:attr/textColorPrimary" />
+
+    <!-- Bank Icon -->
+    <ImageView
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:src="@drawable/ic_bank_building_white"
+        android:layout_marginBottom="24dp"
+        android:contentDescription="AccessiBank logo"
+        app:tint="?attr/pinLoginLogoColor" />
+
+    <!-- Title -->
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Set Your PIN"
+        android:textSize="28sp"
+        android:textColor="?android:attr/textColorPrimary"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="8dp" />
+
+    <!-- Subtitle -->
+    <TextView
+        android:id="@+id/tvSubtitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Create a 4-digit PIN to secure your account"
+        android:textSize="16sp"
+        android:textColor="?android:attr/textColorSecondary"
+        android:gravity="center"
+        android:layout_marginBottom="32dp"
+        android:lineSpacingExtra="4dp" />
+
+    <!-- PIN Input Display -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="32dp"
+        android:gravity="center">
+
+        <View
+            android:id="@+id/pinDot1"
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:layout_margin="8dp"
+            android:background="@drawable/pin_dot_empty"
+            android:contentDescription="PIN digit 1" />
+
+        <View
+            android:id="@+id/pinDot2"
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:layout_margin="8dp"
+            android:background="@drawable/pin_dot_empty"
+            android:contentDescription="PIN digit 2" />
+
+        <View
+            android:id="@+id/pinDot3"
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:layout_margin="8dp"
+            android:background="@drawable/pin_dot_empty"
+            android:contentDescription="PIN digit 3" />
+
+        <View
+            android:id="@+id/pinDot4"
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:layout_margin="8dp"
+            android:background="@drawable/pin_dot_empty"
+            android:contentDescription="PIN digit 4" />
+
+    </LinearLayout>
+
+    <!-- Hidden EditText for PIN input -->
+    <EditText
+        android:id="@+id/etPinInput"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:inputType="numberPassword"
+        android:maxLength="4"
+        android:importantForAccessibility="yes"
+        android:contentDescription="Enter your 4-digit PIN"
+        android:visibility="invisible" />
+
+    <!-- Number Pad -->
+    <GridLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:columnCount="3"
+        android:rowCount="4"
+        android:layout_marginBottom="24dp">
+
+        <!-- Row 1: 1, 2, 3 -->
+        <Button
+            android:id="@+id/btn1"
+            style="?attr/pinButtonStyle"
+            android:text="1" />
+
+        <Button
+            android:id="@+id/btn2"
+            style="?attr/pinButtonStyle"
+            android:text="2" />
+
+        <Button
+            android:id="@+id/btn3"
+            style="?attr/pinButtonStyle"
+            android:text="3" />
+
+        <!-- Row 2: 4, 5, 6 -->
+        <Button
+            android:id="@+id/btn4"
+            style="?attr/pinButtonStyle"
+            android:text="4" />
+
+        <Button
+            android:id="@+id/btn5"
+            style="?attr/pinButtonStyle"
+            android:text="5" />
+
+        <Button
+            android:id="@+id/btn6"
+            style="?attr/pinButtonStyle"
+            android:text="6" />
+
+        <!-- Row 3: 7, 8, 9 -->
+        <Button
+            android:id="@+id/btn7"
+            style="?attr/pinButtonStyle"
+            android:text="7" />
+
+        <Button
+            android:id="@+id/btn8"
+            style="?attr/pinButtonStyle"
+            android:text="8" />
+
+        <Button
+            android:id="@+id/btn9"
+            style="?attr/pinButtonStyle"
+            android:text="9" />
+
+        <!-- Row 4: Empty, 0, Backspace -->
+        <View
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:layout_margin="8dp" />
+
+        <Button
+            android:id="@+id/btn0"
+            style="?attr/pinButtonStyle"
+            android:text="0" />
+
+        <ImageButton
+            android:id="@+id/btnBackspace"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:layout_margin="8dp"
+            android:src="@drawable/ic_backspace"
+            android:background="@drawable/pin_button_background"
+            android:contentDescription="Delete last digit"
+            app:tint="?android:attr/textColorPrimary" />
+
+    </GridLayout>
+
+    <!-- Info Text -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Remember this PIN. You'll use it to sign in to the app."
+        android:textSize="14sp"
+        android:textColor="?android:attr/textColorSecondary"
+        android:gravity="center"
+        android:layout_marginTop="16dp"
+        android:lineSpacingExtra="4dp" />
+
+</LinearLayout>
+
+
+
+

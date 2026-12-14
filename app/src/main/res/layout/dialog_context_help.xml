@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@drawable/dialog_background"
+    android:importantForAccessibility="yes"
+    android:gravity="center_horizontal">
+
+    <ImageView
+        android:id="@+id/imgHelpIcon"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:src="@drawable/ic_help"
+        android:contentDescription="Help icon"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:id="@+id/tvHelpTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Need help?"
+        android:textStyle="bold"
+        android:textSize="20sp"
+        android:textColor="@android:color/black"
+        android:gravity="center"
+        android:layout_marginBottom="12dp" />
+
+    <TextView
+        android:id="@+id/tvHelpBody"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Help content goes here."
+        android:textSize="14sp"
+        android:textColor="@android:color/black"
+        android:lineSpacingExtra="4dp"
+        android:gravity="center" />
+
+    <Button
+        android:id="@+id/btnHelpClose"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Got it"
+        android:layout_marginTop="20dp"
+        android:textStyle="bold"
+        android:textAllCaps="false" />
+
+</LinearLayout>
+
+
+

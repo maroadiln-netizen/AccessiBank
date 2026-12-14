@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Light Theme Specific Colors -->
+    <color name="primary_light">#374151</color>
+    <color name="primary_dark_light">#1F2937</color>
+    <color name="background_light">#FFFFFF</color>
+    <color name="surface_light">#FFFFFF</color>
+    <color name="surface_variant_light">#F8F9FA</color>
+    <color name="text_primary_light">#000000</color>
+    <color name="text_secondary_light">#6C757D</color>
+    <color name="text_disabled_light">#999999</color>
+    <color name="text_hint_light">#BBBBBB</color>
+    <color name="divider_light">#E5E7EB</color>
+    <color name="border_light_light">#E5E7EB</color>
+    <color name="button_background_light">#374151</color>
+    <color name="button_background_pressed_light">#1F2937</color>
+    <color name="button_text_light">#FFFFFF</color>
+    <color name="green_light">#4CAF50</color>
+    <color name="error_light">#DC3545</color>
+    <color name="icon_tint_light">#000000</color>
+    <color name="header_icon_tint_light">#FFFFFF</color>
+    <color name="bank_icon_tint_light">#FFFFFF</color>
+    <color name="menu_icon_tint_light">#FFFFFF</color>
+    <color name="header_title_text_light">#FFFFFF</color>
+    <color name="card_surface_light">#FFFFFF</color>
+    <color name="balance_card_text_light">#FFFFFF</color>
+    <color name="accessibank_logo_light">#374151</color>
+    <color name="pin_login_logo_light">#374151</color>
+</resources>
+
+
+
+
+
+
+

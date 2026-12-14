@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    <!-- TEMP-DURESS: Match the sheet surface so the key looks floating -->
+    <solid android:color="?attr/colorSurface" />
+</shape>
+
+

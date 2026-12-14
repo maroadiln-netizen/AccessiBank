@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.AccessiBank.Light" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <!-- Primary brand color -->
+        <item name="colorPrimary">@color/primary_light</item>
+        <item name="colorPrimaryDark">@color/primary_dark_light</item>
+        <item name="colorAccent">@color/primary_light</item>
+        
+        <!-- Background Colors -->
+        <item name="android:colorBackground">@color/background_light</item>
+        <item name="android:windowBackground">@color/background_light</item>
+        <item name="colorSurface">@color/surface_light</item>
+        <item name="colorOnSurface">@color/text_primary_light</item>
+        <item name="colorOnBackground">@color/text_primary_light</item>
+        
+        <!-- Header surface -->
+        <item name="colorHeaderSurface">@color/header_surface_light</item>
+        
+        <!-- Button backgrounds -->
+        <item name="buttonBgBlue">@drawable/blue_button_background</item>
+        <item name="buttonBgRed">@drawable/red_button_background</item>
+        <item name="buttonBgGreen">@drawable/green_button_background</item>
+        <item name="buttonBgCyan">@drawable/blue_button_background</item>
+        <item name="buttonBgMagenta">@drawable/red_button_background</item>
+        
+        <!-- PIN keypad background -->
+        <item name="pinButtonBackground">@drawable/pin_button_background</item>
+        
+        <!-- Dashboard balance card background -->
+        <item name="balanceCardBackground">@drawable/balance_card_background</item>
+        
+        <!-- Balance card text color -->
+        <item name="balanceCardTextColor">@color/balance_card_text_light</item>
+        
+        <!-- Button text color -->
+        <item name="buttonTextColor">@color/button_text_light</item>
+        
+        <!-- FAB colors -->
+        <item name="fabBackgroundColor">@color/button_background_light</item>
+        <item name="fabIconColor">@color/white</item>
+        
+        <!-- PIN page fingerprint icon color (GRAY for light mode floating effect) -->
+        <item name="pinFingerprintIconColor">@color/button_background</item>
+        
+        <!-- PIN page backspace icon color (GRAY for light mode floating effect) -->
+        <item name="pinBackspaceIconColor">@color/button_background</item>
+        
+        <!-- Button backgrounds -->
+        <item name="buttonSecondaryBackground">@drawable/button_secondary</item>
+        <item name="buttonPrimaryBackground">@drawable/button_primary</item>
+        
+        <!-- Outline button background -->
+        <item name="outlineButtonBackground">@drawable/outline_button_background_light</item>
+        
+        <!-- Icon tint colors -->
+        <item name="iconTintColor">@color/icon_tint_light</item>
+        <item name="headerIconTintColor">@color/header_icon_tint_light</item>
+        <item name="bankIconTintColor">@color/bank_icon_tint_light</item>
+        <item name="menuIconTintColor">@color/menu_icon_tint_light</item>
+        
+        <!-- Text colors -->
+        <item name="errorTextColor">@color/error_light</item>
+        <item name="successTextColor">@color/green_light</item>
+        
+        <!-- Border color -->
+        <item name="borderColor">@color/border_light_light</item>
+        
+        <!-- Card surface color -->
+        <item name="cardSurfaceColor">@color/card_surface_light</item>
+        
+        <!-- Header title text color -->
+        <item name="headerTitleTextColor">@color/header_title_text_light</item>
+        
+        <!-- Button styles -->
+        <item name="buttonStyle">@style/Button.Light</item>
+        <item name="materialButtonStyle">@style/Button.Light</item>
+        
+        <!-- PIN Button style -->
+        <item name="pinButtonStyle">@style/PinButtonStyle.Light</item>
+        
+        <!-- PIN dot drawables -->
+        <item name="pinDotEmpty">@drawable/pin_dot_empty</item>
+        <item name="pinDotFilled">@drawable/pin_dot_filled</item>
+        
+        <!-- Logo colors -->
+        <item name="accessibank_logo_color">@color/accessibank_logo_light</item>
+        <item name="pinLoginLogoColor">@color/pin_login_logo_light</item>
+        
+        <!-- Text colors for light mode -->
+        <item name="android:textColorPrimary">@color/text_primary_light</item>
+        <item name="android:textColorSecondary">@color/text_secondary_light</item>
+        <item name="android:textColorHint">@color/text_hint_light</item>
+        
+        <!-- Status bar and navigation -->
+        <item name="android:statusBarColor">@color/background_light</item>
+        <item name="android:navigationBarColor">@color/background_light</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+    
+    <!-- Light Theme Button Style -->
+    <style name="Button.Light" parent="Button.Base">
+        <item name="android:textColor">@color/button_text_light</item>
+        <item name="backgroundTint">@color/button_background_light</item>
+    </style>
+    
+    <!-- Light Theme PIN Button Style -->
+    <style name="PinButtonStyle.Light" parent="PinButtonStyle.Base">
+        <item name="android:textColor">@color/button_text_light</item>
+    </style>
+</resources>

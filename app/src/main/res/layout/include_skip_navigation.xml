@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- T2: Skip navigation button -->
+<androidx.appcompat.widget.AppCompatButton xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/btnSkipToContent"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginStart="16dp"
+    android:layout_marginTop="8dp"
+    android:layout_marginEnd="16dp"
+    android:layout_marginBottom="8dp"
+    android:background="@drawable/bg_skip_navigation"
+    android:text="Skip to main content"
+    android:textColor="@android:color/white"
+    android:textSize="14sp"
+    android:textAllCaps="false"
+    android:minHeight="48dp"
+    android:minWidth="180dp"
+    android:alpha="0"
+    android:focusable="true"
+    android:focusableInTouchMode="true"
+    android:contentDescription="Skip to main content"
+    android:importantForAccessibility="yes"
+    android:paddingStart="24dp"
+    android:paddingEnd="24dp"
+    android:stateListAnimator="@null" />
+

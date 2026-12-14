@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/dialog_background_rounded"
+    android:padding="24dp">
+
+    <!-- Title -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Session Timeout!"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="?android:attr/textColorPrimary"
+        android:layout_marginBottom="16dp"
+        android:contentDescription="Session timeout dialog title" />
+
+    <!-- Message -->
+    <TextView
+        android:id="@+id/tvInactivityMessage"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Are you still there?"
+        android:textSize="20sp"
+        android:textColor="?android:attr/textColorPrimary"
+        android:layout_marginBottom="12dp"
+        android:gravity="center"
+        android:contentDescription="Inactivity timeout security question" />
+
+    <!-- Timeout info with dynamic countdown -->
+    <TextView
+        android:id="@+id/tvTimeoutMessage"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="You have been inactive for 5 minutes, the session will timeout in 30s."
+        android:textSize="14sp"
+        android:textColor="?android:attr/textColorSecondary"
+        android:layout_marginBottom="24dp"
+        android:gravity="center"
+        android:contentDescription="Inactivity timeout countdown message" />
+
+    <!-- Action Buttons -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginTop="8dp">
+
+        <Button
+            android:id="@+id/btnNo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="NO"
+            android:textColor="?attr/buttonTextColor"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            android:paddingTop="12dp"
+            android:paddingBottom="12dp"
+            android:layout_marginEnd="16dp"
+            android:background="?attr/buttonPrimaryBackground"
+            android:contentDescription="No, I am not here - log out" />
+
+        <Button
+            android:id="@+id/btnYes"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="YES"
+            android:textColor="?attr/buttonTextColor"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            android:paddingTop="12dp"
+            android:paddingBottom="12dp"
+            android:background="?attr/buttonPrimaryBackground"
+            android:contentDescription="Yes, I am here - continue session" />
+
+    </LinearLayout>
+
+</LinearLayout>

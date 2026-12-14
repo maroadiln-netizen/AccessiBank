@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/dropdown_background"
+    android:elevation="8dp"
+    android:padding="8dp"
+    android:minWidth="160dp">
+
+    <TextView
+        android:id="@+id/menuSettings"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="Settings"
+        android:textColor="?android:attr/textColorPrimary"
+        android:textSize="16sp"
+        android:gravity="center_vertical"
+        android:padding="12dp"
+        android:background="?android:attr/colorBackground"
+        android:contentDescription="Settings menu item"
+        android:clickable="true"
+        android:focusable="true" />
+
+    <!-- Separator -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="?android:attr/colorControlHighlight"
+        android:layout_marginHorizontal="8dp" />
+
+    <TextView
+        android:id="@+id/menuEapLimits"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="EAP Limits"
+        android:textColor="?android:attr/textColorPrimary"
+        android:textSize="16sp"
+        android:gravity="center_vertical"
+        android:padding="12dp"
+        android:background="?android:attr/colorBackground"
+        android:contentDescription="EAP limits menu item"
+        android:clickable="true"
+        android:focusable="true" />
+
+    <!-- Separator -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="?android:attr/colorControlHighlight"
+        android:layout_marginHorizontal="8dp" />
+
+    <TextView
+        android:id="@+id/menuDebitOrders"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="Debit Orders"
+        android:textColor="?android:attr/textColorPrimary"
+        android:textSize="16sp"
+        android:gravity="center_vertical"
+        android:padding="12dp"
+        android:background="?android:attr/colorBackground"
+        android:contentDescription="Debit orders menu item"
+        android:clickable="true"
+        android:focusable="true" />
+
+</LinearLayout>
